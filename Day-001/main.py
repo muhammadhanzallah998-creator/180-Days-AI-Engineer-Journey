@@ -1,11 +1,10 @@
-"""
-Day 001 — AI Engineer Journey
+# Day 001 — AI Engineer Journey
 
-Add today's code below.
-"""
 
-def main():
-    print("Day 001 — keep learning and building!")
+# Topic : Computer programming kya hoti hai?
 
-if __name__ == "__main__":
-    main()
+
+# Add today's code below.
+
+
+# No code yet
