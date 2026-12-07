@@ -1,16 +1,15 @@
-# Day 001
+## Day 001
 
 ## Today's topic
-_Add today's topic here._
+Computer programming kya hoti hai?
 
 ## What I learned
-- 
+ 
+Q: What is Computer?
+Q: What is Computer Program?
+Q: What is programming?
 
-## Practice / task
-- 
+Answers in notes.md
 
-## Result
-- 
 
 ## LinkedIn post
-_Add the link to today's LinkedIn post, if published._
