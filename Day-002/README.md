@@ -23,3 +23,4 @@ and how hardware and software interact.
 Day 2 of 180 - Zero to AI Engineer.
 
 ## LinkedIn post
+https://lnkd.in/p/dyTJmU7F
