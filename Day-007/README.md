@@ -10,7 +10,7 @@
 - What is Float?
 - What is Boolean?
 - Difference between int and float.
-- What does type() do?
+- What does type() do? 
 
 ## Practice / task
 
