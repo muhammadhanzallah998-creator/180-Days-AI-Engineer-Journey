@@ -27,3 +27,4 @@ Bina upar ka code copy kiye ye program banao:
 - Check karo ke har variable ka data type kya hai.
 
 ## LinkedIn post
+https://lnkd.in/p/dyy33mp7
