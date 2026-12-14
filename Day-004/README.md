@@ -5,7 +5,6 @@ Python 3.15.2 install kiya.
 Python Launcher verify kiya.
 VS Code terminal use kiya.
 
-
 ## Commands I learned
 
 ```powershell
