@@ -11,6 +11,5 @@ Q: What is programming?
 
 Answers in notes.md
 
-
 ## LinkedIn post
 https://github.com/muhammadhanzallah998-creator/180-Days-AI-Engineer-Journey/
