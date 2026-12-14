@@ -5,7 +5,7 @@
 - Software
 - Operating System
 - CPU, RAM, SSD and HDD
-- C Drive and D Drive
+- C Drive and D Drive 
 - File Management
 
 ## Practical Tasks
