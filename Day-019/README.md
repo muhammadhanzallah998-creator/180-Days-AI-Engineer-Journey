@@ -17,4 +17,4 @@ Python String Methods
 - Mini test score: 5/5.
 
 ## LinkedIn post
-- Add link after publishing.
+https://lnkd.in/p/dZtu-vHf
